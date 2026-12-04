@@ -1,0 +1,164 @@
+nav {
+    position: sticky;
+    display: flex;
+    align-items: center;
+}
+
+.header {
+    height: 60px;
+    background-color: #242526;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.header p{
+    font-size: 20px;
+    margin-left: 15px;
+}
+
+.header a {
+    color: white;
+}
+
+
+* {
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* Hide the checkbox */
+.menu {
+  display: none;
+}
+
+/* Style the hamburger icon container */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+/* Style the three bars of the hamburger */
+.hamburger span {
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+/*#sidebar {
+    display: none; /* Or use transform: translateX(-100%) for animation
+    padding: 0;
+    flex-direction: column;
+    align-items: normal;
+    width: 250px;
+    background: #5D300F;
+    position: sticky;
+    height: auto;
+    min-height: 100vh;
+    top: 50px;
+}*/
+
+/*#sidebar {
+    display: none;
+    position: sticky;
+    top: 50px; /* Adjust this to match the height of your brown header bar 
+    
+    width: 250px; /* Fixed width for your sidebar
+    min-width: 250px; /* Prevents the column from shrinking
+    
+    /* Calculate height: Full viewport minus the top header bar 
+    height: calc(100vh - 60px); 
+    
+    background-color: #5D300F; /* Your brown color 
+    padding: 20px;
+    box-sizing: border-box;
+    
+    /* Keeps the sidebar text above anything else just in case
+    z-index: 10; 
+}*/
+
+
+
+#scontent {
+    width: 250px;
+    min-width: 250px;
+    height: 100%; /* Fills the wrapper height */
+    background-color: #0C243C;
+    padding: 20px;
+    box-sizing: border-box;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+    /* Ensures no main content can ever slide underneath it */
+    z-index: 10;
+
+    display: none;
+}
+
+#scontent a {
+    color: white;
+}
+
+/* 5. THE MIDDLE CONTENT: The ONLY part that moves */
+.mcontent {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    
+    /* CRITICAL: This isolates the scrolling to this container only */
+    overflow-y: auto; 
+    height: 100%; 
+}
+
+.mainc {
+    display: flex;
+    flex: 1;
+    height: calc(100vh - 60px); /* Full screen minus header height */
+    overflow: hidden;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden; /* Stops the outer window from scrolling */
+    font-size: 1em;
+	line-height: 1.3em;
+}
+
+/* classes */
+.burntred {
+	color: #E94D40;
+}
+.navyblue {
+	color: #0C243C;
+}
+.specialcakesfont {
+	font-family: Arial, sans-serif;
+}
+.floatleft {
+    float: left;
+}
+.floatright {
+    float: right;
+}
+.clearboth {
+    clear: both;
+}
+
+
+#astlge {
+    cursor:
+}
